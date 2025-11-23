@@ -8,10 +8,10 @@ These documents focus on the customs formats used in games such as Clone Hero, P
 
 To start reading these docs, pick a format and read its general overview:
 
-- [.chart](../doc/FileFormats/.chart/Core%20Infrastructure.md)
-- [.mid](../doc/FileFormats/.mid/Core%20Infrastructure.md)
-- [song.ini](../doc/FileFormats/song.ini/Core%20Infrastructure.md)
-- [Audio files](../doc/FileFormats/Audio%20Files.md)
+- [[.chart|chart-Core-Infrastructure]]
+- [[.mid|mid-Core-Infrastructure]]
+- [[song.ini|songini-Core-Infrastructure]]
+- [[Audio files|Audio-Files]]
 
 It is *very* important that these general overview docs are read first, as they contain important notes which other docs assume you have read and understood.
 
